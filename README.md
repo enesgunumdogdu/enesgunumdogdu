@@ -1,6 +1,6 @@
 # Hey, I'm Enes 👋🏾
 
-Software developer with a Computer Engineering degree from Erciyes University. Interested in algorithms, AI, and building things people actually use. Currently focused on iOS development, AI, and backend technologies.
+Software developer with a Computer Engineering degree from Erciyes University. Interested in algorithms, AI, and building things people actually use. Currently focused on mobile development, AI, and backend technologies.
 
 ---
 
